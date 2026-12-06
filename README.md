@@ -1,4 +1,4 @@
-# My templatge for new ml projects
+# My template for new ml projects
 I use this template for having setup done easily with the things I use the most
 
 ## Setup 
